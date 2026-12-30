@@ -76,6 +76,8 @@
   --fs-roboto-flex-md: 0.875rem;
   --fs-roboto-flex-base: 1rem;
   --fs-roboto-flex-lg: 1.25rem;
+
+  --px-lg: 2.18rem;
 }
 
 html {
@@ -118,5 +120,6 @@ ul[role="list"] {
 @media (width >= 80em) {
   :root {
     --fw-sora-Bold: 700;
+    --px-lg: 7.625rem;
   }
 }
